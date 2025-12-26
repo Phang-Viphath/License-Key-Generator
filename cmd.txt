@@ -1,0 +1,1 @@
+pyinstaller --onefile --windowed --icon="me1.ico" --add-data "me1.ico;." lisence.py
